@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SERENDI CAT - App Home</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <style>
+        body { font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif; }
+        .card-hover { transition: transform 0.2s ease, box-shadow 0.2s ease; }
+        .card-hover:active { transform: scale(0.98); box-shadow: 0 4px 8px rgba(0,0,0,0.08); }
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <!-- App Status Bar (Simulated) -->
+    <div class="bg-orange-500 h-5 w-full"></div>
+
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-30">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fa fa-paw text-orange-500 text-xl"></i>
+                <span class="text-xl font-bold text-gray-900">SERENDI CAT</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <button class="text-gray-600 hover:text-orange-500">
+                    <i class="fa fa-search text-lg"></i>
+                </button>
+                <button class="text-gray-600 hover:text-orange-500 relative">
+                    <i class="fa fa-bell text-lg"></i>
+                    <span class="absolute -top-1 -right-1 w-4 h-4 bg-red-500 rounded-full text-white text-xs flex items-center justify-center">3</span>
+                </button>
+                <div class="w-9 h-9 rounded-full overflow-hidden border-2 border-orange-100">
+                    <img src="https://cdn.royalcanin-weshare-online.io/ljLw-m8BN5A8uWWAhDSd/v2/ec67th-british-shorthair-cat-lying-down-on-a-white-rug-next-to-a-feeding-bowl?w=1440&fm=jpg&auto=format%2Ccompress" alt="User Avatar" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-4">
+        <!-- Greeting & Cat Profile -->
+        <div class="bg-gradient-to-r from-orange-50 to-orange-100 rounded-2xl p-5 mb-6">
+            <div class="flex justify-between items-start">
+                <div>
+                    <h2 class="text-lg font-semibold text-gray-900">Hi, Cat Parent! 🐱</h2>
+                    <p class="text-gray-600 text-sm mt-1">Momo’s health score: 98/100</p>
+                </div>
+                <button class="bg-white text-orange-500 rounded-full px-3 py-1 text-sm font-medium shadow-sm hover:bg-orange-50 transition">
+                    Update Profile
+                </button>
+            </div>
+            <div class="flex items-center gap-3 mt-4">
+                <div class="w-14 h-14 rounded-full overflow-hidden border-3 border-white shadow-sm">
+                    <img src="https://www.katespet.com/uploads/wenan/diqipian/wenzhang-7%20(2).jpg" alt="Cat Momo" class="w-full h-full object-cover">
+                </div>
+                <div>
+                    <h3 class="font-bold text-gray-900">Momo</h3>
+                    <p class="text-gray-500 text-xs">British Shorthair • 2 years 3 months</p>
+                </div>
+                <div class="ml-auto flex gap-2">
+                    <button class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-orange-500 shadow-sm">
+                        <i class="fa fa-edit text-xs"></i>
+                    </button>
+                    <button class="w-8 h-8 rounded-full bg-white flex items-center justify-center text-orange-500 shadow-sm">
+                        <i class="fa fa-plus text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Core Functions Grid -->
+        <h3 class="font-bold text-gray-900 mb-3">Quick Access</h3>
+        <div class="grid grid-cols-4 gap-3 mb-8">
+            <!-- Health Tracking -->
+            <div class="flex flex-col items-center p-3 bg-white rounded-xl shadow-sm card-hover">
+                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-2">
+                    <i class="fa fa-heartbeat text-blue-500 text-xl"></i>
+                </div>
+                <span class="text-xs font-medium text-gray-800 text-center">Health<br>Tracking</span>
+            </div>
+            <!-- Scientific Feeding -->
+            <div class="flex flex-col items-center p-3 bg-white rounded-xl shadow-sm card-hover">
+                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mb-2">
+                    <i class="fa fa-cutlery text-green-500 text-xl"></i>
+                </div>
+                <span class="text-xs font-medium text-gray-800 text-center">Scientific<br>Feeding</span>
+            </div>
+            <!-- Community -->
+            <div class="flex flex-col items-center p-3 bg-white rounded-xl shadow-sm card-hover">
+                <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mb-2">
+                    <i class="fa fa-users text-purple-500 text-xl"></i>
+                </div>
+                <span class="text-xs font-medium text-gray-800 text-center">Meow Fun<br>Community</span>
+            </div>
+            <!-- Social Good -->
+            <div class="flex flex-col items-center p-3 bg-white rounded-xl shadow-sm card-hover">
+                <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mb-2">
+                    <i class="fa fa-paw text-green-500 text-xl"></i>
+                </div>
+                <span class="text-xs font-medium text-gray-800 text-center">Stray<br>Rescue</span>
+            </div>
+            <!-- Product Shop -->
+            <div class="flex flex-col items-center p-3 bg-white rounded-xl shadow-sm card-hover">
+                <div class="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center mb-2">
+                    <i class="fa fa-shopping-bag text-orange-500 text-xl"></i>
+                </div>
+                <span class="text-xs font-medium text-gray-800 text-center">Product<br>Shop</span>
+            </div>
+            <!-- Vet Consult -->
+            <div class="flex flex-col items-center p-3 bg-white rounded-xl shadow-sm card-hover">
+                <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mb-2">
+                    <i class="fa fa-user-md text-blue-500 text-xl"></i>
+                </div>
+                <span class="text-xs font-medium text-gray-800 text-center">Vet<br>Consult</span>
+            </div>
+            <!-- Nutrition Plan -->
+            <div class="flex flex-col items-center p-3 bg-white rounded-xl shadow-sm card-hover">
+                <div class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center mb-2">
+                    <i class="fa fa-calendar-check-o text-purple-500 text-xl"></i>
+                </div>
+                <span class="text-xs font-medium text-gray-800 text-center">Nutrition<br>Plan</span>
+            </div>
+            <!-- More -->
+            <div class="flex flex-col items-center p-3 bg-white rounded-xl shadow-sm card-hover">
+                <div class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center mb-2">
+                    <i class="fa fa-ellipsis-h text-gray-500 text-xl"></i>
+                </div>
+                <span class="text-xs font-medium text-gray-800 text-center">More<br>Tools</span>
+            </div>
+        </div>
+
+        <!-- Featured Products Carousel -->
+        <h3 class="font-bold text-gray-900 mb-3">Recommended for Momo</h3>
+        <div class="relative mb-8">
+            <div class="flex gap-4 overflow-x-auto scrollbar-hide pb-2">
+                <!-- Product Card 1 -->
+                <div class="min-w-[150px] bg-white rounded-xl shadow-sm overflow-hidden card-hover">
+                    <div class="h-24 overflow-hidden">
+                        <img src="https://cdn.royalcanin-weshare-online.io/2kBwD48BRYZmsWpcaCpJ/v3/how-to-choose-cat-food-5?w=1440&fm=jpg&auto=format%2Ccompress" alt="Custom Protein Kibble" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-3">
+                        <h4 class="font-medium text-gray-900 text-sm line-clamp-2">Custom Protein Kibble</h4>
+                        <div class="flex items-center mt-1">
+                            <span class="text-orange-500 font-bold text-sm">¥89</span>
+                            <span class="text-gray-400 line-through text-xs ml-1">¥119</span>
+                        </div>
+                        <button class="w-full bg-orange-500 text-white rounded-full text-xs py-1 mt-2 font-medium hover:bg-orange-600 transition">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product Card 2 -->
+                <div class="min-w-[150px] bg-white rounded-xl shadow-sm overflow-hidden card-hover">
+                    <div class="h-24 overflow-hidden">
+                        <img src="http://p3.itc.cn/images01/20200624/c4ba0c6d1f8c42e2b80d4f05a5a2e612.png" alt="Hairball Control Treats" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-3">
+                        <h4 class="font-medium text-gray-900 text-sm line-clamp-2">Hairball Control Treats</h4>
+                        <div class="flex items-center mt-1">
+                            <span class="text-orange-500 font-bold text-sm">¥45</span>
+                            <span class="text-gray-400 line-through text-xs ml-1">¥59</span>
+                        </div>
+                        <button class="w-full bg-orange-500 text-white rounded-full text-xs py-1 mt-2 font-medium hover:bg-orange-600 transition">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product Card 3 -->
+                <div class="min-w-[150px] bg-white rounded-xl shadow-sm overflow-hidden card-hover">
+                    <div class="h-24 overflow-hidden">
+                        <img src="https://www.katespet.com/uploads/wenan/diqipian/wenzhang-7%20(2).jpg" alt="Hydrating Cat Food" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-3">
+                        <h4 class="font-medium text-gray-900 text-sm line-clamp-2">Hydrating Wet Food</h4>
+                        <div class="flex items-center mt-1">
+                            <span class="text-orange-500 font-bold text-sm">¥69</span>
+                            <span class="text-gray-400 line-through text-xs ml-1">¥89</span>
+                        </div>
+                        <button class="w-full bg-orange-500 text-white rounded-full text-xs py-1 mt-2 font-medium hover:bg-orange-600 transition">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+                <!-- Product Card 4 -->
+                <div class="min-w-[150px] bg-white rounded-xl shadow-sm overflow-hidden card-hover">
+                    <div class="h-24 overflow-hidden">
+                        <img src="http://p6.itc.cn/images01/20200624/a58bfffbe1724f4f8d1017466e231eeb.png" alt="Dental Care Kit" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-3">
+                        <h4 class="font-medium text-gray-900 text-sm line-clamp-2">Dental Care Kit</h4>
+                        <div class="flex items-center mt-1">
+                            <span class="text-orange-500 font-bold text-sm">¥79</span>
+                            <span class="text-gray-400 line-through text-xs ml-1">¥99</span>
+                        </div>
+                        <button class="w-full bg-orange-500 text-white rounded-full text-xs py-1 mt-2 font-medium hover:bg-orange-600 transition">
+                            Add to Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <button class="absolute top-1/2 right-0 -translate-y-1/2 bg-white rounded-full w-8 h-8 flex items-center justify-center shadow-md text-orange-500">
+                <i class="fa fa-chevron-right text-xs"></i>
+            </button>
+        </div>
+
+        <!-- Health & Feeding Reminder -->
+        <div class="bg-white rounded-2xl shadow-sm p-4 mb-6">
+            <div class="flex items-center justify-between mb-3">
+                <h3 class="font-bold text-gray-900">Today’s Reminders</h3>
+                <button class="text-orange-500 text-sm font-medium">View All</button>
+            </div>
+            <div class="space-y-3">
+                <div class="flex items-center gap-3 p-2 bg-orange-50 rounded-lg">
+                    <div class="w-10 h-10 bg-orange-100 rounded-full flex items-center justify-center text-orange-500">
+                        <i class="fa fa-bowl-rice"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="font-medium text-gray-900 text-sm">Morning Feeding</h4>
+                        <p class="text-gray-500 text-xs">Custom kibble (50g) • 09:00 AM</p>
+                    </div>
+                    <button class="bg-orange-500 text-white rounded-full w-6 h-6 flex items-center justify-center">
+                        <i class="fa fa-check text-xs"></i>
+                    </button>
+                </div>
+                <div class="flex items-center gap-3 p-2 bg-blue-50 rounded-lg">
+                    <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-500">
+                        <i class="fa fa-syringe"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="font-medium text-gray-900 text-sm">Flea Prevention</h4>
+                        <p class="text-gray-500 text-xs">Monthly treatment due • 3 days left</p>
+                    </div>
+                    <button class="bg-gray-200 text-gray-500 rounded-full w-6 h-6 flex items-center justify-center">
+                        <i class="fa fa-clock-o text-xs"></i>
+                    </button>
+                </div>
+                <div class="flex items-center gap-3 p-2 bg-green-50 rounded-lg">
+                    <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center text-green-500">
+                        <i class="fa fa-tint"></i>
+                    </div>
+                    <div class="flex-1">
+                        <h4 class="font-medium text-gray-900 text-sm">Water Change</h4>
+                        <p class="text-gray-500 text-xs">Fresh water for Momo • Daily</p>
+                    </div>
+                    <button class="bg-gray-200 text-gray-500 rounded-full w-6 h-6 flex items-center justify-center">
+                        <i class="fa fa-clock-o text-xs"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Social Good Impact -->
+        <div class="bg-gradient-to-r from-green-50 to-green-100 rounded-2xl p-4 mb-6">
+            <div class="flex items-center justify-between mb-3">
+                <h3 class="font-bold text-gray-900">Your Impact</h3>
+                <a href="#" class="text-green-600 text-sm font-medium">Track Fund</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="w-16 h-16 bg-green-500 rounded-full flex flex-col items-center justify-center text-white">
+                    <span class="text-2xl font-bold">3</span>
+                    <span class="text-xs">Cats Helped</span>
+                </div>
+                <div class="flex-1">
+                    <div class="flex justify-between items-center mb-1">
+                        <span class="text-sm text-gray-700">Total Donation</span>
+                        <span class="text-sm font-bold text-green-600">¥45.80</span>
+                    </div>
+                    <div class="w-full bg-white rounded-full h-2.5">
+                        <div class="bg-green-500 h-2.5 rounded-full" style="width: 65%"></div>
+                    </div>
+                    <p class="text-xs text-gray-500 mt-1">65% towards monthly goal (¥70)</p>
+                </div>
+            </div>
+            <div class="mt-3 flex items-center gap-2">
+                <img src="http://p7.itc.cn/images01/20200624/2e5b079a7776413ea8a795b5d0118123.png" alt="Rescued Cat" class="w-10 h-10 rounded-full border-2 border-white">
+                <div class="flex-1">
+                    <p class="text-sm text-gray-700">You helped rescue <span class="font-medium">Lucky</span> last month!</p>
+                    <p class="text-xs text-gray-500">He’s now adopted by a loving family 🥰</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Community Highlights -->
+        <h3 class="font-bold text-gray-900 mb-3">Community Highlights</h3>
+        <div class="bg-white rounded-2xl shadow-sm overflow-hidden mb-6">
+            <div class="flex items-center justify-between p-4 border-b border-gray-100">
+                <h4 class="font-medium text-gray-900">Meow Fun Posts</h4>
+                <a href="#" class="text-orange-500 text-sm font-medium">View All</a>
+            </div>
+            <div class="p-4">
+                <div class="flex gap-3 mb-4">
+                    <div class="w-10 h-10 rounded-full overflow-hidden">
+                        <img src="https://www.petpetin.com/uploads/pexels_david_yu_17393531_0275ebc11d.jpeg" alt="User" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center justify-between">
+                            <h5 class="font-medium text-gray-900 text-sm">CatLover_Emma</h5>
+                            <span class="text-gray-400 text-xs">2h ago</span>
+                        </div>
+                        <p class="text-gray-700 text-sm mt-1">Momo’s favorite new toy! She’s been playing with it for hours 😻 #CatToys</p>
+                        <div class="grid grid-cols-2 gap-2 mt-2">
+                            <img src="http://p6.itc.cn/images01/20200624/a58bfffbe1724f4f8d1017466e231eeb.png" alt="Cat Playing" class="w-full h-24 rounded-lg object-cover">
+                            <img src="https://k.sinaimg.cn/n/spider20220804/426/w649h577/20220804/fc08-291f572d0f12162e0d7cd2a934de80ae.png/w700d1q75cms.jpg?by=cms_fixed_width" alt="Cat Playing" class="w-full h-24 rounded-lg object-cover">
+                        </div>
+                        <div class="flex items-center gap-4 mt-2">
+                            <button class="flex items-center gap-1 text-gray-500 text-sm">
+                                <i class="fa fa-heart-o"></i>
+                                <span>128</span>
+                            </button>
+                            <button class="flex items-center gap-1 text-gray-500 text-sm">
+                                <i class="fa fa-comment-o"></i>
+                                <span>32</span>
+                            </button>
+                            <button class="flex items-center gap-1 text-gray-500 text-sm">
+                                <i class="fa fa-share"></i>
+                                <span>8</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex gap-3">
+                    <div class="w-10 h-10 rounded-full overflow-hidden">
+                        <img src="http://copyright.bdstatic.com/vcg/creative/9b7ce25284246a1ed500b9f462cefd54.jpg@wm_1,k_cGljX2JqaHdhdGVyLmpwZw==" alt="User" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex items-center justify-between">
+                            <h5 class="font-medium text-gray-900 text-sm">Dr.CatVet</h5>
+                            <span class="text-gray-400 text-xs">5h ago</span>
+                        </div>
+                        <p class="text-gray-700 text-sm mt-1">Summer heat tips: How to keep your cat cool and hydrated! 🐾 #CatCare</p>
+                        <div class="flex items-center gap-2 mt-2 text-sm text-gray-600">
+                            <span class="bg-blue-50 text-blue-600 px-2 py-0.5 rounded-full text-xs">Vet Approved</span>
+                            <span class="bg-purple-50 text-purple-600 px-2 py-0.5 rounded-full text-xs">Hot Topic</span>
+                        </div>
+                        <div class="flex items-center gap-4 mt-2">
+                            <button class="flex items-center gap-1 text-gray-500 text-sm">
+                                <i class="fa fa-heart-o"></i>
+                                <span>256</span>
+                            </button>
+                            <button class="flex items-center gap-1 text-gray-500 text-sm">
+                                <i class="fa fa-comment-o"></i>
+                                <span>48</span>
+                            </button>
+                            <button class="flex items-center gap-1 text-gray-500 text-sm">
+                                <i class="fa fa-share"></i>
+                                <span>16</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav class="fixed bottom-0 left-0 right-0 bg-white border-t border-gray-200 z-30">
+        <div class="grid grid-cols-5 gap-1">
+            <button class="flex flex-col items-center justify-center py-2 text-orange-500">
+                <i class="fa fa-home text-lg"></i>
+                <span class="text-xs mt-1 font-medium">Home</span>
+            </button>
+            <button class="flex flex-col items-center justify-center py-2 text-gray-500 hover:text-orange-500 transition">
+                <i class="fa fa-shopping-bag text-lg"></i>
+                <span class="text-xs mt-1 font-medium">Shop</span>
+            </button>
+            <button class="flex flex-col items-center justify-center py-2 text-white">
+                <div class="w-12 h-12 bg-orange-500 rounded-full -mt-4 flex items-center justify-center shadow-lg">
+                    <i class="fa fa-plus text-xl"></i>
+                </div>
+                <span class="text-xs mt-1 font-medium">Post</span>
+            </button>
+            <button class="flex flex-col items-center justify-center py-2 text-gray-500 hover:text-orange-500 transition">
+                <i class="fa fa-users text-lg"></i>
+                <span class="text-xs mt-1 font-medium">Community</span>
+            </button>
+            <button class="flex flex-col items-center justify-center py-2 text-gray-500 hover:text-orange-500 transition">
+                <i class="fa fa-user text-lg"></i>
+                <span class="text-xs mt-1 font-medium">Profile</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Floating Action Button (Post) -->
+    <!-- Already integrated in bottom nav -->
+
+    <script>
+        // Simulate tab switching
+        const navButtons = document.querySelectorAll('nav button');
+        navButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // Remove active state from all buttons
+                navButtons.forEach(b => {
+                    if (!b.querySelector('.fa-plus')) {
+                        b.classList.remove('text-orange-500');
+                        b.classList.add('text-gray-500');
+                    }
+                });
+                // Add active state to clicked button
+                if (!btn.querySelector('.fa-plus')) {
+                    btn.classList.remove('text-gray-500');
+                    btn.classList.add('text-orange-500');
+                }
+            });
+        });
+
+        // Simulate like button
+        const likeButtons = document.querySelectorAll('.fa-heart-o').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                const parent = e.target.closest('button');
+                if (e.target.classList.contains('fa-heart-o')) {
+                    e.target.classList.replace('fa-heart-o', 'fa-heart');
+                    e.target.parentElement.classList.add('text-red-500');
+                    e.target.parentElement.classList.remove('text-gray-500');
+                    // Update like count
+                    const countSpan = parent.querySelector('span');
+                    countSpan.textContent = parseInt(countSpan.textContent) + 1;
+                } else {
+                    e.target.classList.replace('fa-heart', 'fa-heart-o');
+                    e.target.parentElement.classList.remove('text-red-500');
+                    e.target.parentElement.classList.add('text-gray-500');
+                    // Update like count
+                    const countSpan = parent.querySelector('span');
+                    countSpan.textContent = parseInt(countSpan.textContent) - 1;
+                }
+            });
+        });
+    </script>
+</body>
+</html>
